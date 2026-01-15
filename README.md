@@ -1,6 +1,6 @@
 # Context-Aware Multi-Modal Signal Reconstruction System
 
-[Explore the Live Multi-Modal Signal Reconstruction App 📡](Insert Streamlit Link)
+[Explore the Live Multi-Modal Signal Reconstruction App 📡](https://context-aware-multi-modal-signal-reconstruction.streamlit.app/)
 
 This project utilizes a **Context-Aware Dual-Path 1D-Convolutional Autoencoder** to fuse 3-channel sensor data (Radar, Sonar, and IR) with environmental data. The model effectively removes random noise and reconstructs signals back into their physical domain, achieving a **validation MSE of 0.0380**.
 
